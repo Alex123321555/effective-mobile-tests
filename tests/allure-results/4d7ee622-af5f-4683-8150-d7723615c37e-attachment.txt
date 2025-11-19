@@ -1,0 +1,5 @@
+✓ About link is visible
+✓ Services link is visible
+✓ Contacts link is visible
+✓ Vacancies link is visible
+✓ Reviews link is visible
